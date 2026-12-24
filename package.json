@@ -4,7 +4,7 @@
     "displayName": "Ruby Solargraph",
     "description": "A Ruby language server featuring code completion, intellisense, and inline documentation",
     "icon": "solargraph.png",
-    "version": "0.25.1",
+    "version": "0.26.0",
     "categories": [
         "Programming Languages",
         "Linters",
@@ -212,6 +212,11 @@
                         "debug"
                     ],
                     "default": "warn"
+                },
+                "solargraph.trustedWorkspace": {
+                    "type": "boolean",
+                    "description": "Trust workspace assets (e.g., local RuboCop configurations)",
+                    "default": false
                 }
             }
         },

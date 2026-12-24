@@ -1,3 +1,6 @@
+## 0.26.0 - December 24, 2025
+- trustedWorkspace setting
+
 ## 0.25.1 - June 27, 2025
 - Language client ID
 - Update dependencies
