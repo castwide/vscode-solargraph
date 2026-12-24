@@ -38,9 +38,6 @@
         "onCommand:solargraph.rebuildAllGemDocs"
     ],
     "main": "./out/extension.js",
-    "files": [
-        "views"
-    ],
     "contributes": {
         "configuration": {
             "title": "Solargraph settings for Ruby",
