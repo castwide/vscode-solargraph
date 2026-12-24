@@ -1,4 +1,4 @@
-## 0.26.0 - December 24, 2025
+## 0.26.0 - December 24, 2026
 - trustedWorkspace setting
 - Update dependencies
 
